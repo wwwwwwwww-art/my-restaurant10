@@ -5,7 +5,7 @@
       cuisine: 'Итальянская · винная карта',
       rating: 4.7,
       price: '₽₽₽',
-      image: './img/Restaurant_intérieur.jpg',
+      image: './img/pexels-photo-1618911.avif',
       slotsCount: 3
     },
     {
